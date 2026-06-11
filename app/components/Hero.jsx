@@ -24,10 +24,10 @@ export default function HeroSection() {
             className="
               text-sm
               sm:text-base
-              md:text-lg
-              font-bold
+              md:text-[18px]
+              font-[700]
               uppercase
-              tracking-[4px]
+            
               text-white
             "
           >
@@ -58,7 +58,7 @@ export default function HeroSection() {
               text-3xl
               sm:text-4xl
               md:text-5xl
-              lg:text-6xl
+              lg:text-[50px]
               font-bold
               uppercase
               text-white
@@ -94,15 +94,15 @@ export default function HeroSection() {
                 md:text-lg
               "
             >
-              <span>Adopt</span>
+              <span className="text-[18px]">Adopt</span>
 
               <span className="h-2 w-2 rounded-full bg-white" />
 
-              <span>Nurture</span>
+              <span className="text-[18px]">Nurture</span>
 
               <span className="h-2 w-2 rounded-full bg-white" />
 
-              <span>Deliver</span>
+              <span className="text-[18px]">Deliver</span>
             </div>
           </div>
 
@@ -119,6 +119,8 @@ export default function HeroSection() {
                 transition
                 hover:bg-white
                 hover:text-black
+                text-[13px]
+                cursor-pointer
               "
             >
               Register Now
@@ -129,7 +131,7 @@ export default function HeroSection() {
               alt="Arrow"
               width={40}
               height={40}
-              className="w-8 md:w-10"
+              className="w-5 md:w-7"
             />
           </div>
         </div>

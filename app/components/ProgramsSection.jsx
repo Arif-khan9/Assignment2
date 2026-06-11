@@ -26,7 +26,7 @@ export default function ProgramsSection() {
 
           <div className="max-w-[650px]">
             <div className="flex items-start gap-2">
-              <h2 className="text-4xl md:text-5xl font-bold text-black">
+              <h2 className="text-4xl md:text-[36px] font-[700] text-black">
                 Programs
               </h2>
 

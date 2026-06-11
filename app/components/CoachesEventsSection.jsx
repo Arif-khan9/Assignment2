@@ -35,7 +35,6 @@ export default function CoachesEventsSection() {
       
         <div className="relative h-[300px] md:h-[340px] overflow-hidden bg-[#9DB715]">
 
-          {/* Watermark */}
           <img
             src="/events.svg"
             alt=""
@@ -51,7 +50,7 @@ export default function CoachesEventsSection() {
             "
           />
 
-          {/* Content */}
+        
           <div className="relative z-10 flex h-full flex-col justify-center px-6 md:px-12 lg:px-20 text-white">
             <div className="flex items-start gap-3">
               <h2 className="text-3xl md:text-[42px] font-bold">

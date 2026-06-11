@@ -54,7 +54,7 @@ export default function KeyFeatures() {
         <div className="flex flex-col gap-8 lg:flex-row lg:items-start lg:justify-between">
           <div>
             <div className="flex items-start gap-2">
-              <h2 className="text-4xl font-bold text-black md:text-5xl">
+              <h2 className="text-4xl font-bold text-black md:text-[36px]">
                 key Features
               </h2>
 
@@ -84,7 +84,7 @@ export default function KeyFeatures() {
         </div>
 
       
-        <div className="mt-16 grid grid-cols-1 gap-14 lg:grid-cols-2 lg:gap-x-24">
+        <div className="mt-16 grid grid-cols-1 gap-14 lg:grid-cols-2 lg:gap-x-24 text-[16px]">
           {[0, 1].map((column) => (
             <div key={column} className="space-y-10">
               {features.map((item, index) => (

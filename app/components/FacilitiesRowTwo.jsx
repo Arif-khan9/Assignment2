@@ -93,7 +93,7 @@ export default function FacilitiesRowTwo() {
                   className="
                     mt-6
                     max-w-[420px]
-                    text-[18px]
+                    text-[16px]
                     leading-8
                     text-[#555]
                   "

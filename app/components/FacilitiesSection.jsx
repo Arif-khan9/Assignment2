@@ -18,14 +18,14 @@ export default function FacilitiesSection() {
       <div className="max-w-[1100px] mx-auto px-5 pt-20 lg:pt-28">
         <div className="max-w-[420px]">
           <div className="flex items-start gap-2">
-            <h2 className="text-[42px] font-bold text-black">
+            <h2 className="text-[36px] font-[700] text-black">
               Facilities
             </h2>
 
             <span className="h-3 w-3 rounded-full bg-[#99B81B] mt-2" />
           </div>
 
-          <p className="mt-5 text-[#555] leading-8">
+          <p className="mt-5 text-[#555] leading-8 text-[16px] font-[300]">
             Lorem Ipsum has been the industry's standard dummy text
             ever since the 1500s,
           </p>

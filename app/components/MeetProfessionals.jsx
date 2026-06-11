@@ -29,8 +29,8 @@ export default function MeetProfessionals() {
               <h2
                 className="
                   text-4xl
-                  md:text-5xl
-                  font-bold
+                  md:text-[36px]
+                  font-[700]
                   text-black
                 "
               >

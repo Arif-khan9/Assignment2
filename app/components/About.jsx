@@ -14,9 +14,9 @@ const About = () => {
       />
 
       <div className="text-center lg:text-left">
-        <p className="text-lg md:text-xl lg:text-2xl font-normal">
+        <p className="text-lg md:text-xl lg:text-[24px] font-normal">
           To be the first venue in the world to have{" "}
-          <span className="text-[#99B81B] font-bold">
+          <span className="text-[#99B81B] font-[700]">
             60 multi surface courts
           </span>
           <br />
@@ -25,9 +25,9 @@ const About = () => {
           in the Asia Pacific producing grand slam champions.
         </p>
 
-        <ul className="flex flex-wrap justify-center lg:justify-start gap-6 md:gap-10 mt-10 text-lg md:text-xl">
+        <ul className="flex flex-wrap justify-center lg:justify-start gap-6 md:gap-10 mt-10 text-lg md:text-[25px]">
           <li>
-            <a className="font-semibold text-black border-b-2 border-[#99B81B] pb-1">
+            <a className="font-semibold text-[25px] font-[600] text-black border-b-2 border-[#99B81B] pb-1">
               About Us
             </a>
           </li>
@@ -43,11 +43,11 @@ const About = () => {
 
       <div className="max-w-xl">
 
-        <h2 className="text-3xl md:text-4xl font-bold">
+        <h2 className="text-3xl md:text-[36px] font-[700] text-[#000000]">
           About Us
         </h2>
 
-        <p className="mt-4 text-gray-700 leading-7">
+        <p className="mt-4 text-gray-700 leading-7 text-[16px] font-[300]">
           To be the first venue in the world to have 60 multi
           surface courts at one location and establish first
           one stop tennis academy in the Asia Pacific
@@ -57,35 +57,35 @@ const About = () => {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-10">
 
           <div>
-            <h3 className="text-[#99B81B] text-3xl font-semibold">
+            <h3 className="text-[#99B81B] text-3xl md:text-[36px] md:font-[600] font-semibold">
               20
             </h3>
-            <p>courts</p>
+            <p >courts</p>
           </div>
 
           <div>
-            <h3 className="text-[#99B81B] text-3xl font-semibold">
+            <h3 className="text-[#99B81B] text-3xl font-semibold md:text-[36px] md:font-[600]">
               12
             </h3>
-            <p>coaches</p>
+            <p className='font-[300] text-[20]'>coaches</p>
           </div>
 
           <div>
-            <h3 className="text-[#99B81B] text-3xl font-semibold">
+            <h3 className="text-[#99B81B] text-3xl font-semibold md:text-[36px] md:font-[600]">
               17
             </h3>
-            <p>years</p>
+            <p className='font-[300] text-[20]'>years</p>
           </div>
 
           <div>
-            <h3 className="text-[#99B81B] text-3xl font-semibold">
+            <h3 className="text-[#99B81B] text-3xl font-semibold md:text-[36px] md:font-[600]" >
               10
             </h3>
-            <p>clubs</p>
+            <p className='font-[300] text-[20]'>clubs</p>
           </div>
         </div>
 
-        <button className="mt-10 h-12 px-8 rounded-full bg-[#99B81B] text-white">
+        <button className="mt-10 h-12 px-8 text-[13px] rounded-full bg-[#99B81B] text-white">
           Read More
         </button>
 
@@ -123,9 +123,10 @@ const About = () => {
           text-white
           text-2xl
           md:text-3xl
-          lg:text-5xl
+          lg:text-[35px]
           font-semibold
           leading-relaxed
+          md:font-[600]
         "
       >
         ‘’ We have created an environment ideal for
@@ -136,11 +137,11 @@ const About = () => {
 
       <div className="w-40 md:w-60 h-[1px] bg-white mt-10" />
 
-      <h3 className="mt-8 text-white text-lg">
+      <h3 className="mt-8 text-white text-lg md:text-20px">
         John Doe
       </h3>
 
-      <p className="text-gray-300">
+      <p className="text-gray-300 text-[16px]">
         Chairman
       </p>
 

@@ -18,7 +18,7 @@ export default function Footer() {
 
           <div>
             
-            <div className="grid grid-cols-2 gap-y-8 text-center md:grid-cols-3 lg:grid-cols-6 lg:text-left">
+            <div className="grid grid-cols-2 gap-y-8 text-center md:grid-cols-3 lg:grid-cols-6 lg:text-left text-[16px]">
               <a href="#">About Us</a>
               <a href="#">Coaches</a>
               <a href="#">News</a>
@@ -38,11 +38,11 @@ export default function Footer() {
             <div className="grid gap-12 lg:grid-cols-2">
              
               <div>
-                <h3 className="text-[36px] font-medium text-[#99B81B]">
+                <h3 className="text-[20px] font-[500] text-[#99B81B]">
                   Signature Slam Academy
                 </h3>
 
-                <p className="mt-8 text-[22px]">
+                <p className="mt-8 text-[16px] font-[400]">
                   30 Wills Hill Road, Lovedale, NSW
                 </p>
 
@@ -53,7 +53,7 @@ export default function Footer() {
                       className="text-[#99B81B]"
                     />
 
-                    <span className="text-[20px]">
+                    <span className="text-[16px] font-[400]">
                       +91 5642589752
                     </span>
                   </div>
@@ -64,7 +64,7 @@ export default function Footer() {
                       className="text-[#99B81B]"
                     />
 
-                    <span className="text-[20px]">
+                    <span className="text-[16px] font-[400]">
                       info@ssagroup.com
                     </span>
                   </div>
@@ -73,7 +73,7 @@ export default function Footer() {
 
               
               <div>
-                <h3 className="text-[36px] font-medium text-[#99B81B]">
+                <h3 className="text-[36px] font-medium text-[#99B81B] text-[20px] font-[500]">
                   Connect with us
                 </h3>
 
@@ -130,14 +130,14 @@ export default function Footer() {
             lg:justify-between
           "
         >
-          <p>Terms And Condition</p>
+          <p className='text-[16px] font-[400]'>Terms And Condition</p>
 
-          <p>
+          <p className='text-[16px] font-[400]'>
             © 2023 All Rights Reserved
             www.signatureslamacademy.com
           </p>
 
-          <p>Privacy Policy</p>
+          <p className='text-[16px] font-[400]'>Privacy Policy</p>
         </div>
       </div>
     </footer>
